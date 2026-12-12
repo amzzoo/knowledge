@@ -1,6 +1,6 @@
 # 让 macOS 上的一条 Tailscale RDP 连接走 Clash / MESL
 
-[网络目录](../) · [现场数据与诊断方法](measurements.md) · [构建脚本](build-intel.sh) · [启动脚本](rdp.py)
+[网络目录](../) · [后续复盘：出口漂移与首次刷新卡顿](rdp-under-load.md) · [现场数据与诊断方法](measurements.md) · [构建脚本](build-intel.sh) · [启动脚本](rdp.py)
 
 **适用场景**　Mac 经公网直连远端 Ubuntu 时，RDP 拖动窗口要几秒才更新。相同桌面经 Clash 代理的 SSH 隧道很流畅，希望保留 Tailnet 身份、授权和加密。
 
